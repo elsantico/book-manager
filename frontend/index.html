@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Manager</title>
+    <link rel="icon" type="image/png" href="https://png.pngtree.com/png-clipart/20241108/original/pngtree-stack-of-books-and-opened-book-on-the-top-cartoon-illustration-png-image_16720054.png">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Book Manager</h1>
+    </header>
+    <div class="contenido">
+        <div class="columna1">
+            <h2>Add book</h2>
+            <form class="formcreate" id="book-form">
+                <label>Title</label>
+                <input id="title" placeholder="Write title">
+                <label>Author</label>
+                <input id="author" placeholder="Write author">
+                <label>Year published</label>
+                <input id="year_published" placeholder="Write the year of publication" type="number">
+                <label for="status">Book condition</label>
+                <select id="status" name="status">
+                    <option value="unfinished">Unfinished</option>
+                    <option value="reading">Reading</option>
+                    <option value="finished">Finished</option>
+                </select>
+                <button type="submit" id="submit-btn">Create book</button>
+            </form>
+            <h3 id="message" color="green"></h3>
+        </div>
+        <div class="columna2">
+            <div id="books-container"></div>
+        </div>
+    </div>
+    <footer>©2026 Book Manager -- developed by Jesús Santos Mercado</footer>
+    <script src="js/books.js"></script>
+</body>
+</html>
